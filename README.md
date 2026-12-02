@@ -1,1 +1,1 @@
-# ktor-studies
+# ktor studies
